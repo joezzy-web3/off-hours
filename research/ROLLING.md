@@ -4,16 +4,16 @@ The fixed test in docs/STUDY.md covers each contract's first bar up to the New Y
 is never re-run on new data. This file applies the same three claims, with the same code and nothing changed, to
 everything recorded after that date. A scheduled job rewrites it every hour, so it keeps growing.
 
-Updated 2026-12-01 15:03 UTC. 381 moves in 61 closed sessions since the fixed test ended.
+Updated 2026-12-01 16:03 UTC. 384 moves in 62 closed sessions since the fixed test ended.
 The first six weeks of this period (to 8 October 2026) were looked at before the rules were fixed; see research/PREREGISTRATION.md.
 
 | | Since the fixed test | Fixed test |
 | --- | ---: | ---: |
-| Moves | 381 | 1,175 |
-| Move after the call, basis points | 9.1 (-43.7 to 57.4) | -3.9 (-23.4 to 15.5) |
-| Moves that held | 65.9% (58.0% to 73.3%) | 63.6% (59.5% to 67.5%) |
-| Prices inside the 80% range | 76.1% (68.7% to 83.2%) | 78.2% (74.8% to 81.6%) |
-| Points a call | 2.28 (0.11 to 4.36) | 1.51 (0.50 to 2.50) |
+| Moves | 384 | 1,175 |
+| Move after the call, basis points | 11.6 (-38.6 to 60.4) | -3.9 (-23.4 to 15.5) |
+| Moves that held | 66.1% (58.3% to 73.5%) | 63.6% (59.5% to 67.5%) |
+| Prices inside the 80% range | 76.0% (68.8% to 83.1%) | 78.2% (74.8% to 81.6%) |
+| Points a call | 2.36 (0.18 to 4.40) | 1.51 (0.50 to 2.50) |
 | Timing rule against half and half, basis points | 0.0 (0.0 to 0.0) | 0.0 (-1.7 to 1.6) |
 
 Figures in brackets are 95% intervals from resampling whole closed sessions.
@@ -38,4 +38,4 @@ Every month on record, fixed test and after. No intervals: a single month is a s
 | 2026-08 | 49 | 13 | 79.6% | 63.3% | 95.5 | 87.8% | 6.53 |
 | 2026-09 | 93 | 20 | 72.0% | 62.4% | 49.5 | 76.3% | 3.81 |
 | 2026-10 | 152 | 22 | 62.5% | 48.0% | -27.8 | 79.6% | 1.65 |
-| 2026-11 | 123 | 17 | 64.2% | 59.3% | 26.0 | 69.9% | 1.52 |
+| 2026-11 | 126 | 18 | 65.1% | 59.5% | 33.3 | 69.8% | 1.78 |
