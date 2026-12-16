@@ -5,12 +5,12 @@ happened next. Every hour a scheduled job appends the new Bitget candles, replay
 changed, and counts here only the calls it published before their outcome existed. Nothing is tuned on
 what this finds. It only keeps score.
 
-Updated 2026-12-16 12:20 UTC. Candles on file through 2026-12-16 12:00 UTC.
+Updated 2026-12-16 13:03 UTC. Candles on file through 2026-12-16 13:00 UTC.
 
 | | Live calls | Test set (study) |
 | --- | ---: | ---: |
 | Calls graded | 302 | 1,175 |
-| Calls waiting for a bell | 0 | |
+| Calls waiting for a bell | 1 | |
 | Moves that held | 61.6% | 63.6% |
 | Prices inside the 80% range | 75.5% | 78.2% |
 | Points a call | 1.20 | 1.51 |
